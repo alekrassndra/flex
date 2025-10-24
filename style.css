@@ -1,0 +1,160 @@
+/* -----основне */
+* {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  background: #fafafa;
+  color: hsl(234, 12%, 34%);
+}
+/* ----- */
+
+/* -----налаштування тексту */
+h1 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+h1,
+h1 + p {
+  width: 445px;
+  font-size: 36px;
+  line-height: 54px;
+  text-align: center;
+  letter-spacing: 0.25px;
+}
+
+h2 {
+  font-size: 20px;
+  line-height: 30px;
+  width: 135px;
+  margin-bottom: 6px;
+}
+
+h1 + p,
+h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+p + p,
+article p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0.104167px;
+  mix-blend-mode: normal;
+  opacity: 0.5;
+  width: 540px;
+}
+
+article p {
+  font-size: 13px;
+  line-height: 23px;
+  width: 286px;
+}
+
+p + p {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+h1 + p {
+  margin-bottom: 16px;
+}
+/* ----- */
+
+/* -----налаштування карток */
+article {
+  width: 350px;
+  height: 250px;
+  background-color: #fff;
+  box-shadow: 0px 15px 30px -11px rgba(131, 166, 210, 0.5);
+  border-radius: 8px;
+  position: relative;
+}
+
+article.supervisor,
+article.team,
+article.karma,
+article.calculator {
+  background-size: auto auto, 64px 64px;
+  background-repeat: no-repeat;
+  background-position: top center, bottom 15% right 10%;
+}
+
+article.supervisor {
+  background-image: url(./images/border-supervisor.svg), url(./images/icon-supervisor.svg);
+}
+article.team {
+  background-image: url(./images/border-team.svg), url(./images/icon-team-builder.svg);
+}
+article.karma {
+  background-image: url(./images/border-karma.svg), url(./images/icon-karma.svg);
+}
+article.calculator {
+  background-image: url(./images/border-calculator.svg), url(./images/icon-calculator.svg);
+}
+
+/* ----- */
+
+/* -----налаштування флекс */
+.flex {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+div.flex {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 1110px;
+  height: 530px;
+}
+
+article {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+article div {
+  height: 186px;
+}
+
+article.supervisor,
+article.team,
+article.karma,
+article.calculator {
+  flex-shrink: 0;
+}
+
+article.karma {
+  order: 1;
+}
+article.supervisor,
+article.calculator {
+  transform: translateY(50%);
+}
+/* ----- */
